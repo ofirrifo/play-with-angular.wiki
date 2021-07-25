@@ -1,1 +1,1 @@
-Welcome to the play-with-angular wiki!
+[Make faster build with angular](https://github.com/ofirrifo/play-with-angular/wiki/Make-faster-build-with-Angular)
